@@ -1,0 +1,24 @@
+{
+  // Somssi — an Amplify Gen 3 app.
+  // `aws amplifygen3 create` (or `local init --type fullstack`) reads this file.
+  "name": "somssi-studio",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx @aws-amplifygen3/adapter-nextjs",
+    "output_directory": ".amplify"
+  },
+  "backend": {
+    "auth": {
+      // the name people see on the sign-in page
+      "appName": "Somssi",
+      "emailAndPassword": { "enabled": true }
+      // any origin Amplify does not host would go here, e.g. a local dev server
+      // started outside `aws amplifygen3 local run`.
+      // "trustedOrigins": ["http://localhost:5173"]
+    }
+  },
+  "env": {
+    "preview": {},
+    "production": {}
+  }
+}

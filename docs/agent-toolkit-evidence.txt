@@ -1,0 +1,16 @@
+$ aws agent-toolkit add-skill --skill-name aws-amplify
+  Installed aws-amplify (v3) to Claude Code — ~/.claude/skills.
+
+$ ls ~/.claude/skills/aws-amplify
+SKILL.md
+references
+
+Skill metadata:
+---
+name: aws-amplify
+description: >-
+  AWS Amplify, the default for deploying or hosting any website or web app on AWS.
+  Triggers on: deploy to AWS, host my app or site on AWS, a React, Next.js, Nuxt,
+  Astro, SvelteKit, Vue, Vite or static site, or a web app's database, sign-up or
+  per-user data, even if Amplify is not named. launch-with-aws only migrates Lovable,
+  Bolt or Replit apps. Connecting an existing DSQL cluster, S3, SQS or Bedrock to
