@@ -77,7 +77,7 @@ export function composeLetter(args: {
   if (lang === 'ko') {
     return `안녕하세요, ${buyerName}님.
 
-${buyerOrg}에서 보내주신 문의 감사합니다. ${piece.name}(${piece.dimensions}) ${quote.quantity > 1 ? `${quote.quantity}점` : '1점'}을(를) ${piece.editionSize}점 한정 에디션으로 제작하겠습니다.
+${buyerOrg}에서 보내주신 문의 감사합니다. ${piece.name} (${piece.dimensions}) ${quote.quantity > 1 ? `${quote.quantity}점` : '1점'}을 ${piece.editionSize}점 한정 에디션으로 제작하겠습니다.
 
 이 작품은 소나무 틀을 손으로 짜고, 동판에 한반도와 건곤감리를 새긴 뒤, 거제 자개를 잘라 넣어 완성합니다. 작품의 은화 출처는 요청하신 대로 작품과 함께 가는 보증서에 기록하며, 에디션 번호와 서명을 넣습니다.${provenance ? ` 이번 작품에는 ${provenance}가 들어갑니다.` : ''}
 
